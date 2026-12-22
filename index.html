@@ -37,11 +37,19 @@ dialog{width:min(460px,calc(100% - 30px));max-height:90vh;border:1px solid #4242
 @media(max-width:390px){.wordmark{font-size:16px}.header-right{margin-left:auto}.header-right button{padding:8px}.toolbar-left{gap:6px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.editor-caret{animation:none}}
 </style>
+<style>
+/* Atalho para a central Coiseras */
+.coiseras-back{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:none;min-height:32px;padding:6px 10px;border:1px solid #3e3e3e;border-radius:4px;background:#151515;color:#eee;text-decoration:none;font:500 12px/1.2 Inter,Arial,sans-serif;letter-spacing:0;white-space:nowrap;cursor:pointer;transition:color .15s,border-color .15s,background .15s}
+.coiseras-back span{font-size:16px;line-height:1}
+.coiseras-back:hover{border-color:#ffd202;color:#ffd202;background:#202020}
+.coiseras-back:focus-visible{outline:2px solid #ffd202;outline-offset:3px}
+.coiseras-brand-group{display:flex;align-items:center;gap:13px;min-width:0;flex-shrink:0}@media(max-width:420px){.coiseras-brand-group{gap:9px}.coiseras-back{padding-inline:8px}}
+</style>
 </head>
 <body>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="ico-eye" viewBox="0 0 24 24"><path d="M2 12s3.7-7 10-7 10 7 10 7-3.7 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="ico-book" viewBox="0 0 24 24"><path d="M12 5c-3-2-7-2-10-1v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1v15"/></symbol><symbol id="ico-shuffle" viewBox="0 0 24 24"><path d="M3 6h3c5 0 7 12 12 12h3m-4-4 4 4-4 4M3 18h3c5 0 7-12 12-12h3m-4-4 4 4-4 4"/></symbol><symbol id="ico-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M3 16v5h18v-5"/></symbol><symbol id="ico-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M3 16v5h18v-5"/></symbol><symbol id="ico-left" viewBox="0 0 24 24"><path d="M3 5h18M3 10h12M3 15h18M3 20h12"/></symbol><symbol id="ico-center" viewBox="0 0 24 24"><path d="M3 5h18M7 10h10M3 15h18M7 20h10"/></symbol><symbol id="ico-right" viewBox="0 0 24 24"><path d="M3 5h18M9 10h12M3 15h18M9 20h12"/></symbol><symbol id="ico-reset" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></symbol><symbol id="ico-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol><symbol id="ico-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="ico-right-arrow" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol><symbol id="ico-transparent" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" stroke-dasharray="3 3"/></symbol></svg>
 <header>
- <div class="wordmark">STENCIL LAB</div>
+ <div class="coiseras-brand-group"><a class="coiseras-back" href="https://jainelo.github.io/coiseras/" aria-label="Voltar ao Coiseras" title="Voltar ao Coiseras"><span aria-hidden="true">←</span> Coiseras</a><div class="wordmark">STENCIL LAB</div></div>
  <div class="header-right">
   <button id="guide" class="withicon"><svg class="icon" aria-hidden="true"><use href="#ico-book"/></svg>GUIA</button>
   <div class="export-wrap">
