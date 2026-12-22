@@ -1,4 +1,4 @@
-# Stencil Type Lab
+# Stencil Lab
 
 Ferramenta de direção de arte que transforma texto em grafismos com estética de stencil urbano, diretamente no navegador.
 
@@ -15,4 +15,4 @@ Aplicação estática, sem backend, dependências externas ou etapa de compilaç
 
 O processamento ocorre no navegador. A fonte TBWA Grotesk Bold **não** é distribuída neste repositório; seu arquivo é carregado localmente pelo navegador. As fontes de interface Inter e Special Gothic Expanded One estão incorporadas com suas respectivas licenças no HTML.
 
-Versão 1.0.
+Versão 1.0.1.
